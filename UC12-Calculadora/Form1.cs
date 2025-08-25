@@ -175,8 +175,55 @@ namespace UC12_Calculadora
                     labeldisplay.Text = labeldisplay.Text + n2.ToString() + " = ";
                     resultado = n1 + n2; 
                     break;
+
+                case "-":
+                    labeldisplay.Text = labeldisplay.Text + n2.ToString() + " = ";
+                    resultado = n1 - n2;
+                    break;
+                case "*":
+                    labeldisplay.Text = labeldisplay.Text + n2.ToString() + " = ";
+                    resultado = n1 * n2;
+                    break;
+                case "/":
+                    labeldisplay.Text = labeldisplay.Text + n2.ToString() + " = ";
+                    resultado = n1 / n2;
+                    break;
             }
             textBoxdisplay.Text = resultado.ToString();
+        }
+
+        private void buttonsub_Click(object sender, EventArgs e)
+        {
+            operacao = "-";
+            n1 = Convert.ToDouble(textBoxdisplay.Text);
+            textBoxdisplay.Text = "0";
+            labeldisplay.Text = n1.ToString() + " - ";
+        }
+
+        private void buttonmulti_Click(object sender, EventArgs e)
+        {
+            operacao = "*";
+            n1 = Convert.ToDouble(textBoxdisplay.Text);
+            textBoxdisplay.Text = "0";
+            labeldisplay.Text = n1.ToString() + " * ";
+
+        }
+
+        private void buttondiv_Click(object sender, EventArgs e)
+        {
+            operacao = "/";
+            n1 = Convert.ToDouble(textBoxdisplay.Text);
+            textBoxdisplay.Text = "0";
+            labeldisplay.Text = n1.ToString() + " / ";
+        }
+
+        private void buttonce_Click(object sender, EventArgs e)
+        {
+            if (textBoxdisplay.Text.Length > 0)
+            { 
+                textBoxdisplay.Text = textBoxdisplay.Text.Substring(0, textBoxdisplay.Text.Length - 1);
+                
+            }
         }
     }
 }

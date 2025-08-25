@@ -261,6 +261,7 @@
             this.buttondiv.TabIndex = 14;
             this.buttondiv.Text = "/";
             this.buttondiv.UseVisualStyleBackColor = false;
+            this.buttondiv.Click += new System.EventHandler(this.buttondiv_Click);
             // 
             // buttonmulti
             // 
@@ -275,6 +276,7 @@
             this.buttonmulti.TabIndex = 13;
             this.buttonmulti.Text = "X";
             this.buttonmulti.UseVisualStyleBackColor = false;
+            this.buttonmulti.Click += new System.EventHandler(this.buttonmulti_Click);
             // 
             // buttonsub
             // 
@@ -289,6 +291,7 @@
             this.buttonsub.TabIndex = 12;
             this.buttonsub.Text = "-";
             this.buttonsub.UseVisualStyleBackColor = false;
+            this.buttonsub.Click += new System.EventHandler(this.buttonsub_Click);
             // 
             // textBoxdisplay
             // 
@@ -314,6 +317,7 @@
             this.buttonce.TabIndex = 17;
             this.buttonce.Text = "CE";
             this.buttonce.UseVisualStyleBackColor = false;
+            this.buttonce.Click += new System.EventHandler(this.buttonce_Click);
             // 
             // buttonc
             // 
